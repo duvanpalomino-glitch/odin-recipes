@@ -1,36 +1,66 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    <h1>Hanburguesa</h1>
-    <a href="./pizza.html">pizza</a>
-    <a href="./lasagna.html">lasagna</a>
-    <a href="../index.html">home</a><br> <br>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>hamburguesa</title>
+    <link rel="stylesheet" href="../styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>Hanburguesa</h1>
+      <a href="./pizza.html">pizza</a>
+      <a href="./lasagna.html">lasagna</a>
+      <a href="../index.html">home</a>
+      <br />
+      <br />
+    </header>
     <!-- Foto de pixnio comida rapida (Licencia CC0) - URL original: https://pixnio.com/es/comida-bebida/la-pizza/comida-rapida-pepperoni-salami-tomate-pizza-queso-mozzarella#img_info -->
-    <img src="https://pixnio.com/free-images/2017/07/28/2017-07-28-21-18-37-1536x1022.jpg" alt="hamburguesa" height="400px" width="800px">
-    <img src="../imagenes/hamburguesa.jpeg" alt="Hanburguesas" height="400px" width="800px">
-<h2>Descripcion</h2>
-<p>
-    Una hamburguesa es un plato icónico de la comida <strong>rápida</strong> que consiste en un <em>disco de carne picada —generalmente de res— cocinado a la plancha o a la parrilla, servido entre dos panes ligeros</em>.
-</p>
-<h2>ingredientes</h2>
-<ul>
-    <li>La Carne (El núcleo)</li>
-    <li>El Pan</li>
-    <li>El Queso (El aglutinante)</li>
-    <li>Los Vegetales (El frescor)</li>
-    <li> Las Salsas</li>
-</ul>
-<h2>Pasos</h2>
-<ol>
-    <li>Preparar los ingredientes</li>
-    <li>Tostar el pan (El escudo)</li>
-    <li>Cocinar la carne</li>
-    <li>El armado estratégico</li>
-</ol>
-</body>
+
+    <img
+      src="../imagenes/hamburguesa.jpeg"
+      alt="Hanburguesas"
+      height="auto"
+      width="200px"
+    />
+    <h2 class="p12">Descripcion</h2>
+    <p>
+      Una hamburguesa es un plato icónico de la comida
+      <strong>rápida</strong> que consiste en un
+      <em
+        >disco de carne picada generalmente de res cocinado a la plancha o a la
+        parrilla, servido entre dos panes ligeros</em
+      >.
+    </p>
+    <button id="btn-ingredientes">ingredientes</button>
+    <button id="btn-pasos">pasos</button>
+    <div class="container-hamburguesa">
+      <div
+        class="ingredientes-hamburguesa ocultar"
+        id="contenedor-ingredientes"
+      >
+        <h2>ingredientes</h2>
+        <ul class="ul-hamburguesa">
+          <li>La Carne (El núcleo)</li>
+          <li>El Pan</li>
+          <li>El Queso (El aglutinante)</li>
+          <li>Los Vegetales (El frescor)</li>
+          <li>Las Salsas</li>
+        </ul>
+      </div>
+      <div class="pasos-hamburguesa ocultar" id="contenedor-pasos">
+        <h2>Pasos</h2>
+        <ol class="ol-hamburguesa">
+          <li>Preparar los ingredientes</li>
+          <li>Tostar el pan (El escudo)</li>
+          <li>Cocinar la carne</li>
+          <li>El armado estratégico</li>
+        </ol>
+      </div>
+    </div>
+    <div class="contenedor-footer">
+      <footer>hailer duvan julio palomino</footer>
+    </div>
+  </body>
 </html>

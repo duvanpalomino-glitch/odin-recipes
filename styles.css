@@ -1,0 +1,70 @@
+.fila1,
+.fila2 {
+  padding-inline: 10px;
+  margin-block: 10px;
+}
+
+.enlaces a {
+  display: inline-block;
+  margin-inline: 10px;
+}
+
+body {
+  margin-inline: 20px;
+  margin-block: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#hamburguesaid {
+  margin-left: 0;
+}
+
+a {
+  margin-inline: 10px;
+}
+
+.enlace-pizza {
+  margin-left: 0;
+}
+img {
+  border-radius: 10px;
+}
+
+.container-hamburguesa {
+  display: flex;
+  gap: 30px;
+}
+
+.ingredientes-hamburguesa,
+.pasos-hamburguesa {
+  padding-inline: 5px;
+  flex: 1;
+}
+.ol-hamburguesa {
+  margin-left: 0;
+}
+
+footer {
+  text-align: center;
+}
+
+#enlace-hamburguesa {
+  margin-left: auto;
+}
+
+.pasos-lasagna,
+.ingredientes-lasagna {
+  display: block;
+  padding-inline: 10px;
+  margin-block: 10px;
+}
+.ocultar {
+  display: none;
+}
+h1 {
+  text-align: center;
+}
+
+img {
+  background-position: right 50px;
+}

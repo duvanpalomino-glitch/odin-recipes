@@ -1,49 +1,124 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    <h1>Pizza</h1>
-    <a href="./hamburguesa.html">hamburguesa</a>
-    <a href="./lasagna.html">lasagna</a>
-    <a href="../index.html">home</a><br><br>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>pizza</title>
+    <link rel="stylesheet" href="../styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>Pizza</h1>
+      <div class="enlaces">
+        <a href="./hamburguesa.html">hamburguesa</a>
+        <a href="./lasagna.html">lasagna</a>
+        <a href="../index.html">home</a>
+      </div>
+    </header>
+    <br /><br />
     <!-- Foto de pixnio comida rapida (Licencia CC0) - URL original: https://pixnio.com/es/comida-bebida/la-pizza/comida-rapida-pepperoni-salami-tomate-pizza-queso-mozzarella#img_info -->
-    <img src="https://pixnio.com/free-images/2018/11/12/2018-11-12-13-36-02-1536x1024.jpg" alt="Pizza" height="500px" width="800px">
-    <img src="../imagenes/pizza.jpg" alt="pizza" height="400px" width="800px">
-<h2>Descripcion</h2>
-<p>
-    La pizza es un plato gastronómico de origen <strong>italiano</strong> que consiste en una <em>base plana de masa horneada</em>, tradicionalmente de forma circular, elaborada con <em>harina de trigo, agua, levadura y sal.</em> Esta base se cubre con <em>salsa de tomate, queso mozzarella</em> y una amplia variedad de ingredientes adicionales al gusto
-</p>
-<h2>ingredientes</h2>
-<ul>
-    <li>Harina de trigo: Preferiblemente de fuerza (tipo 00) para lograr elasticidad.</li>
-    <li>Agua: Templada para activar la levadura.</li>
-    <li>Levadura: Seca o fresca, encargada del crecimiento.</li>
-    <li>Sal: Aporta sabor y regula la fermentación.</li>
-    <li>Aceite de oliva: Da suavidad y flexibilidad (opcional en el estilo napolitano).</li>
-</ul>
-<h2>Pasos</h2>
-<ol>
-    <li>Activar: Disolver la levadura con un poco de agua templada y una pizca de azúcar.</li>
-    <li>Mezclar: Hacer un volcán con la harina y la sal sobre la mesa.</li>
-    <li>Verter: Añadir el agua con levadura y el aceite de oliva en el centro.</li>
-    <li>Integrar: Mezclar los ingredientes desde el centro hacia afuera con los dedos.</li>
-    <li>Trabajar: Amasar con fuerza durante 10 minutos hasta lograr una masa lisa y elástica.</li>
-    <li>Bolear: Formar una bola suave con la masa.</li>
-    <li>Reposar: Colocar la masa en un bol engrasado con un paño húmedo encima.</li>
-    <li>Duplicar: Dejar fermentar en un lugar cálido durante 1 a 2 horas.</li>
-    <li>Desgasificar: Presionar la masa con los puños para retirar el exceso de aire.
-    <li>Dividir: Cortar la masa en porciones según el tamaño deseado.</li>
-    <li>Estirar: Extender la masa con las manos desde el centro hacia los bordes.</li>
-    <li>Salsear: Esparcir una capa delgada de salsa de tomate sobre la base.</li>
-    <li>Cubrir: Distribuir el queso mozzarella y tus ingredientes favoritos encima.</li>
-    <li>Precalentar: Encender el horno al máximo (250 °C o más) durante 20 minutos.</li>
-    <li>Cocinar: Hornear la pizza en la parte baja durante 8 a 12 minutos.</li>
-    <li>Dorar: Retirar cuando los bordes estén dorados y el queso esté burbujeante.</li>
-</ol>
-</body>
 
+    <img
+      class="img4"
+      src="../imagenes/pizza.jpg"
+      alt="pizza"
+      height="auto"
+      width="200px"
+    />
+    <div id="container-principal">
+      <h2 id="hello">Descripcion</h2>
+      <p>
+        La pizza es un plato gastronómico de origen
+        <strong>italiano</strong> que consiste en una
+        <em>base plana de masa horneada</em>, tradicionalmente de forma
+        circular, elaborada con
+        <em>harina de trigo, agua, levadura y sal.</em> Esta base se cubre con
+        <em>salsa de tomate, queso mozzarella</em> y una amplia variedad de
+        ingredientes adicionales al gusto
+      </p>
+      <button id="btn-ingredientes-pizza">ingredientes</button>
+
+      <div id="container-ingredientes-pizza" class="fila1 ocultar">
+        <h2>ingredientes</h2>
+
+        <ul>
+          <li>
+            Harina de trigo: Preferiblemente de fuerza (tipo 00) para lograr
+            elasticidad.
+          </li>
+          <li>Agua: Templada para activar la levadura.</li>
+          <li>Levadura: Seca o fresca, encargada del crecimiento.</li>
+          <li>Sal: Aporta sabor y regula la fermentación.</li>
+          <li>
+            Aceite de oliva: Da suavidad y flexibilidad (opcional en el estilo
+            napolitano).
+          </li>
+        </ul>
+      </div>
+      <button id="btn-pasos-pizza">pasos</button>
+      <div id="container-pasos-pizza" class="fila2 ocultar">
+        <h2>Pasos</h2>
+        <ol>
+          <li>
+            Activar: Disolver la levadura con un poco de agua templada y una
+            pizca de azúcar.
+          </li>
+          <li>
+            Mezclar: Hacer un volcán con la harina y la sal sobre la mesa.
+          </li>
+          <li>
+            Verter: Añadir el agua con levadura y el aceite de oliva en el
+            centro.
+          </li>
+          <li>
+            Integrar: Mezclar los ingredientes desde el centro hacia afuera con
+            los dedos.
+          </li>
+          <li>
+            Trabajar: Amasar con fuerza durante 10 minutos hasta lograr una masa
+            lisa y elástica.
+          </li>
+          <li>Bolear: Formar una bola suave con la masa.</li>
+          <li>
+            Reposar: Colocar la masa en un bol engrasado con un paño húmedo
+            encima.
+          </li>
+          <li>
+            Duplicar: Dejar fermentar en un lugar cálido durante 1 a 2 horas.
+          </li>
+          <li>
+            Desgasificar: Presionar la masa con los puños para retirar el exceso
+            de aire.
+          </li>
+          <li>Dividir: Cortar la masa en porciones según el tamaño deseado.</li>
+          <li>
+            Estirar: Extender la masa con las manos desde el centro hacia los
+            bordes.
+          </li>
+          <li>
+            Salsear: Esparcir una capa delgada de salsa de tomate sobre la base.
+          </li>
+          <li>
+            Cubrir: Distribuir el queso mozzarella y tus ingredientes favoritos
+            encima.
+          </li>
+          <li>
+            Precalentar: Encender el horno al máximo (250 °C o más) durante 20
+            minutos.
+          </li>
+          <li>
+            Cocinar: Hornear la pizza en la parte baja durante 8 a 12 minutos.
+          </li>
+          <li>
+            Dorar: Retirar cuando los bordes estén dorados y el queso esté
+            burbujeante.
+          </li>
+        </ol>
+      </div>
+      <footer>
+        <p>hailer duvan julio palomino</p>
+      </footer>
+    </div>
+  </body>
 </html>
