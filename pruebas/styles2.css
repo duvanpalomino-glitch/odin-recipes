@@ -1,0 +1,20 @@
+h1 {
+  text-align: center;
+}
+td,
+th {
+  border: solid 1px;
+  padding: 5px;
+}
+thead {
+  background-color: red;
+  font-family: Arial, Helvetica, sans-serif;
+}
+tbody {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: orange;
+}
+caption {
+  font-weight: bold;
+  margin-block: 20px;
+}

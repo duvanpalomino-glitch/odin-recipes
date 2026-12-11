@@ -1,0 +1,29 @@
+.caja {
+  display: flex;
+  justify-content: center;
+  padding-top: 100px;
+}
+.contenedor {
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+
+  border: 2px;
+  animation: 2s infinite change-color alternate;
+}
+
+@keyframes change-color {
+  from {
+    background-color: rgb(0, 246, 20);
+  }
+  50% {
+    transform: scale(3);
+    background-color: blue;
+  }
+  to {
+    background-color: red;
+  }
+}
+.ocultar {
+  display: none;
+}
